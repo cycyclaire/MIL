@@ -1,0 +1,256 @@
+body {
+
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-image: url("pink.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+
+}
+    
+.types-of-media{
+    background-color: #ffb6c1;
+    color: white; 
+    text-align: center;
+    padding: 25px;
+    border-bottom-left-radius: 40px;
+    border-bottom-right-radius: 40px;
+    box-shadow: 0 4px 10px rgba(207, 55, 192, 0.2);
+}
+.single-column {
+    display: flex;
+    justify-content: center;
+    margin: 30px;
+}
+
+.single-column .column {
+    width: 50%;
+}
+
+.single-header {
+    background-color: #ffb6c1;
+    margin: -20px -20px 15px -20px;
+    padding: 15px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+
+.single-header h2 {
+    margin: 0;
+    text-align: center;
+    color: white;
+    font-family: 'Fredoka', cursive;
+}
+
+.single-column p {
+    text-align: center;
+    color: rgb(40, 9, 9);
+    font-family: 'Quicksand', sans-serif;
+}
+
+.single-column ul{
+    list-style-position: inside;
+    text-align: center;
+    padding: 0;
+}
+
+.single-column li {
+    margin-bottom: 8px;
+}
+
+.types-of-media h1{
+    margin: 0;
+    font-family: 'Fredoka', cursive;
+    font-size: 40px;
+}
+.three-media-header {
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 20px;
+    background-color: #ffb6c1;
+}
+
+.three-media-header h3 {
+    font-family: 'Fredoka', cursive;
+    color: white;
+    font-size: 25px;
+}
+.container {
+
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 20px;
+    margin: 30px;
+
+}
+
+.column {
+
+    width: 30%;
+    background-color: #ffe4ec;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+
+}
+
+.column h2 {
+    text-align: center;
+}
+
+.column-header h2,
+.single-header h2 {
+    color: white;
+    font-family: 'Fredoka', cursive;
+}
+
+.column p {
+
+    font-size: 16px;
+    text-align: center;
+    color:  rgb(40, 9, 9);
+    font-family: 'Quicksand', sans-serif;
+}
+
+.column-header {
+    background-color: #ffb6c1;
+    margin: -20px -20px 15px -20px;
+    padding: 15px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+
+.column-header h2 {
+    margin: 0;
+    text-align: center;
+    color: white;
+    font-family: 'Fredoka', cursive;
+}
+
+.column {
+    width: 30%;
+    background-color: #ffe4ec;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+
+    transition: transform 0.3s ease;
+}
+
+.column:hover {
+    transform: translateY(-10px);
+}
+
+.column {
+    text-align: left;
+}
+
+.column p {
+    color: #8b5e3c;
+    font-family: 'Quicksand', sans-serif;
+    text-align: left;
+}
+
+.column h3 {
+    color: #8b5e3c;
+    font-family: 'Fredoka', cursive;
+    text-align: center;
+}
+
+.column ul {
+    text-align: left;
+    list-style-position: inside;
+    padding: 0;
+    margin: 0;
+    color: #8b5e3c;
+    font-family: 'Quicksand', sans-serif;
+}
+
+.column li {
+    margin-bottom: 8px;
+}
+
+.media-note {
+
+    text-align: center;
+    font-family: 'Quicksand', sans-serif;
+    color: white;
+    font-size: 16px;
+    margin-top: 25px;
+    background-color: #ffb6c1;
+}
+
+.media-table {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+table {
+    width: 90%;
+    border-collapse: collapse;
+    background-color: #ffe4ec;
+    border-radius: 0;
+    overflow: hidden;
+}
+
+th {
+    background-color: #ffb6c1;
+    color: white;
+    padding: 15px;
+    font-family: 'Fredoka', cursive;
+}
+
+td {
+    padding: 15px;
+    text-align: center;
+    color: #8b5e3c;
+}
+
+th,
+td {
+    border: 2px solid #ffffff;
+}
+
+table {
+    transition: transform 0.3s ease;
+}
+
+table:hover {
+    transform: translateY(-10px);
+}
+
+  .s-and-d{
+    background-color: #ffb6c1;
+    color: white; 
+    text-align: center;
+    padding: 25px;
+    border-top-left-radius: 40px;
+    border-top-right-radius: 40px;
+    border-bottom-left-radius: 40px;
+    border-bottom-right-radius: 40px;
+    box-shadow: 0 4px 10px rgba(207, 55, 192, 0.2);
+    font-family: 'Fredoka', cursive;
+    font-size: 40px;
+    font-weight: 800;
+  }
+
+ .members-header {
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+
+.members-header h3 {
+    display: inline-block;
+    padding: 15px 25px;
+    background-color: #ffb6c1;
+    border-radius: 20px;
+    color: white;
+    font-family: 'Fredoka', cursive;
+    font-size: 25px;
+    box-shadow: 0 4px 10px rgba(207, 55, 192, 0.2);
+}
